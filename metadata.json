@@ -1,0 +1,6 @@
+{
+  "name": "Budgetin Aja — Admin Verifikasi",
+  "description": "Portal admin terpisah untuk verifikasi bukti pembayaran, aktivasi paket Premium, log audit, dan pengelolaan akses admin Budgetin Aja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
